@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-02T08:00:02.556Z",
-  "drawsHash": "e80dd472a887156eec2cab55cc9f47c2968b001356a3b072051e780121c4d6c6",
+  "publishedAt": "2026-12-06T08:00:05.857Z",
+  "drawsHash": "b593a07acd43ad0905e6e039c67ba69c7d9bff259225270d4000d7c482621e80",
   "records": [
     {
       "schemaVersion": 1,
@@ -13940,25 +13940,631 @@
         ]
       },
       "checksum": "81677ca5a15f409968413c2983bcd2f56976b36149aed837db8098b947e6c04e"
+    },
+    {
+      "schemaVersion": 1,
+      "mode": "paper",
+      "createdAt": "2026-12-06T08:00:05.798Z",
+      "target": {
+        "id": 3992,
+        "date": "2026-12-08",
+        "cutoffAt": "2026-12-08T22:45:00+02:00",
+        "source": "https://www.pais.co.il/lotto/"
+      },
+      "sourceLastDrawId": 3991,
+      "inputHash": "b593a07acd43ad0905e6e039c67ba69c7d9bff259225270d4000d7c482621e80",
+      "algorithmVersion": "paper-disjoint-v2",
+      "algorithmHash": "2be1edbe483d1178ef82d7dbf4a3310baea09f62469f29cbed4f83badd462167",
+      "pricePerLine": 3,
+      "strategy": [
+        {
+          "numbers": [
+            1,
+            24,
+            25,
+            27,
+            34,
+            35
+          ],
+          "strong": 5,
+          "type": "smart",
+          "label": "בחירה סטטיסטית"
+        },
+        {
+          "numbers": [
+            15,
+            22,
+            28,
+            29,
+            30,
+            31
+          ],
+          "strong": 1,
+          "type": "disjoint-random",
+          "label": "אקראי ללא חפיפה"
+        }
+      ],
+      "baseline": [
+        {
+          "numbers": [
+            5,
+            9,
+            17,
+            24,
+            27,
+            36
+          ],
+          "strong": 3
+        },
+        {
+          "numbers": [
+            3,
+            13,
+            14,
+            20,
+            29,
+            35
+          ],
+          "strong": 1
+        }
+      ],
+      "analysis": {
+        "totalDrawsAnalyzed": 831,
+        "dateRange": {
+          "from": "2019-08-06",
+          "to": "2026-12-05"
+        },
+        "topFrequent": [
+          {
+            "number": 1,
+            "count": 155,
+            "pct": "18.7"
+          },
+          {
+            "number": 35,
+            "count": 154,
+            "pct": "18.5"
+          },
+          {
+            "number": 25,
+            "count": 148,
+            "pct": "17.8"
+          },
+          {
+            "number": 27,
+            "count": 147,
+            "pct": "17.7"
+          },
+          {
+            "number": 21,
+            "count": 146,
+            "pct": "17.6"
+          },
+          {
+            "number": 33,
+            "count": 143,
+            "pct": "17.2"
+          },
+          {
+            "number": 37,
+            "count": 142,
+            "pct": "17.1"
+          },
+          {
+            "number": 9,
+            "count": 141,
+            "pct": "17.0"
+          },
+          {
+            "number": 24,
+            "count": 141,
+            "pct": "17.0"
+          },
+          {
+            "number": 34,
+            "count": 141,
+            "pct": "17.0"
+          }
+        ],
+        "topTrending": [
+          {
+            "number": 35,
+            "score": 12.69
+          },
+          {
+            "number": 37,
+            "score": 12.59
+          },
+          {
+            "number": 2,
+            "score": 12.39
+          },
+          {
+            "number": 21,
+            "score": 11.4
+          },
+          {
+            "number": 1,
+            "score": 11.09
+          },
+          {
+            "number": 18,
+            "score": 11
+          },
+          {
+            "number": 29,
+            "score": 10.72
+          },
+          {
+            "number": 6,
+            "score": 10.53
+          },
+          {
+            "number": 7,
+            "score": 10.16
+          },
+          {
+            "number": 32,
+            "score": 10.16
+          }
+        ],
+        "topOverdue": [
+          {
+            "number": 17,
+            "drawsSinceLastSeen": 25
+          },
+          {
+            "number": 34,
+            "drawsSinceLastSeen": 17
+          },
+          {
+            "number": 14,
+            "drawsSinceLastSeen": 13
+          },
+          {
+            "number": 25,
+            "drawsSinceLastSeen": 13
+          },
+          {
+            "number": 23,
+            "drawsSinceLastSeen": 10
+          },
+          {
+            "number": 4,
+            "drawsSinceLastSeen": 8
+          },
+          {
+            "number": 10,
+            "drawsSinceLastSeen": 8
+          },
+          {
+            "number": 19,
+            "drawsSinceLastSeen": 7
+          },
+          {
+            "number": 24,
+            "drawsSinceLastSeen": 7
+          },
+          {
+            "number": 26,
+            "drawsSinceLastSeen": 7
+          }
+        ],
+        "hotPairs": [
+          {
+            "pair": "23-25",
+            "count": 33
+          },
+          {
+            "pair": "13-25",
+            "count": 31
+          },
+          {
+            "pair": "1-33",
+            "count": 31
+          },
+          {
+            "pair": "25-30",
+            "count": 30
+          },
+          {
+            "pair": "11-35",
+            "count": 29
+          },
+          {
+            "pair": "7-35",
+            "count": 29
+          },
+          {
+            "pair": "21-30",
+            "count": 28
+          },
+          {
+            "pair": "21-23",
+            "count": 28
+          },
+          {
+            "pair": "1-21",
+            "count": 28
+          },
+          {
+            "pair": "1-37",
+            "count": 28
+          },
+          {
+            "pair": "1-3",
+            "count": 27
+          },
+          {
+            "pair": "1-31",
+            "count": 27
+          },
+          {
+            "pair": "2-9",
+            "count": 27
+          },
+          {
+            "pair": "6-20",
+            "count": 27
+          },
+          {
+            "pair": "12-13",
+            "count": 27
+          },
+          {
+            "pair": "5-24",
+            "count": 27
+          },
+          {
+            "pair": "5-9",
+            "count": 26
+          },
+          {
+            "pair": "13-37",
+            "count": 26
+          },
+          {
+            "pair": "7-21",
+            "count": 26
+          },
+          {
+            "pair": "10-35",
+            "count": 26
+          }
+        ],
+        "allScores": [
+          {
+            "number": 1,
+            "score": 69.05,
+            "z": 1.91,
+            "observed": 155,
+            "expected": 134.8
+          },
+          {
+            "number": 35,
+            "score": 68.11,
+            "z": 1.81,
+            "observed": 154,
+            "expected": 134.8
+          },
+          {
+            "number": 25,
+            "score": 62.46,
+            "z": 1.25,
+            "observed": 148,
+            "expected": 134.8
+          },
+          {
+            "number": 27,
+            "score": 61.52,
+            "z": 1.15,
+            "observed": 147,
+            "expected": 134.8
+          },
+          {
+            "number": 21,
+            "score": 60.58,
+            "z": 1.06,
+            "observed": 146,
+            "expected": 134.8
+          },
+          {
+            "number": 33,
+            "score": 57.76,
+            "z": 0.78,
+            "observed": 143,
+            "expected": 134.8
+          },
+          {
+            "number": 37,
+            "score": 56.82,
+            "z": 0.68,
+            "observed": 142,
+            "expected": 134.8
+          },
+          {
+            "number": 9,
+            "score": 55.88,
+            "z": 0.59,
+            "observed": 141,
+            "expected": 134.8
+          },
+          {
+            "number": 24,
+            "score": 55.88,
+            "z": 0.59,
+            "observed": 141,
+            "expected": 134.8
+          },
+          {
+            "number": 34,
+            "score": 55.88,
+            "z": 0.59,
+            "observed": 141,
+            "expected": 134.8
+          },
+          {
+            "number": 5,
+            "score": 53.99,
+            "z": 0.4,
+            "observed": 139,
+            "expected": 134.8
+          },
+          {
+            "number": 11,
+            "score": 53.99,
+            "z": 0.4,
+            "observed": 139,
+            "expected": 134.8
+          },
+          {
+            "number": 2,
+            "score": 53.05,
+            "z": 0.31,
+            "observed": 138,
+            "expected": 134.8
+          },
+          {
+            "number": 12,
+            "score": 52.11,
+            "z": 0.21,
+            "observed": 137,
+            "expected": 134.8
+          },
+          {
+            "number": 29,
+            "score": 52.11,
+            "z": 0.21,
+            "observed": 137,
+            "expected": 134.8
+          },
+          {
+            "number": 7,
+            "score": 51.17,
+            "z": 0.12,
+            "observed": 136,
+            "expected": 134.8
+          },
+          {
+            "number": 23,
+            "score": 51.17,
+            "z": 0.12,
+            "observed": 136,
+            "expected": 134.8
+          },
+          {
+            "number": 20,
+            "score": 49.29,
+            "z": -0.07,
+            "observed": 134,
+            "expected": 134.8
+          },
+          {
+            "number": 8,
+            "score": 48.35,
+            "z": -0.17,
+            "observed": 133,
+            "expected": 134.8
+          },
+          {
+            "number": 19,
+            "score": 48.35,
+            "z": -0.17,
+            "observed": 133,
+            "expected": 134.8
+          },
+          {
+            "number": 30,
+            "score": 48.35,
+            "z": -0.17,
+            "observed": 133,
+            "expected": 134.8
+          },
+          {
+            "number": 6,
+            "score": 47.41,
+            "z": -0.26,
+            "observed": 132,
+            "expected": 134.8
+          },
+          {
+            "number": 13,
+            "score": 47.41,
+            "z": -0.26,
+            "observed": 132,
+            "expected": 134.8
+          },
+          {
+            "number": 10,
+            "score": 46.46,
+            "z": -0.35,
+            "observed": 131,
+            "expected": 134.8
+          },
+          {
+            "number": 28,
+            "score": 45.52,
+            "z": -0.45,
+            "observed": 130,
+            "expected": 134.8
+          },
+          {
+            "number": 4,
+            "score": 43.64,
+            "z": -0.64,
+            "observed": 128,
+            "expected": 134.8
+          },
+          {
+            "number": 18,
+            "score": 43.64,
+            "z": -0.64,
+            "observed": 128,
+            "expected": 134.8
+          },
+          {
+            "number": 31,
+            "score": 43.64,
+            "z": -0.64,
+            "observed": 128,
+            "expected": 134.8
+          },
+          {
+            "number": 16,
+            "score": 42.7,
+            "z": -0.73,
+            "observed": 127,
+            "expected": 134.8
+          },
+          {
+            "number": 17,
+            "score": 42.7,
+            "z": -0.73,
+            "observed": 127,
+            "expected": 134.8
+          },
+          {
+            "number": 32,
+            "score": 42.7,
+            "z": -0.73,
+            "observed": 127,
+            "expected": 134.8
+          },
+          {
+            "number": 22,
+            "score": 41.76,
+            "z": -0.82,
+            "observed": 126,
+            "expected": 134.8
+          },
+          {
+            "number": 36,
+            "score": 41.76,
+            "z": -0.82,
+            "observed": 126,
+            "expected": 134.8
+          },
+          {
+            "number": 14,
+            "score": 40.82,
+            "z": -0.92,
+            "observed": 125,
+            "expected": 134.8
+          },
+          {
+            "number": 26,
+            "score": 39.88,
+            "z": -1.01,
+            "observed": 124,
+            "expected": 134.8
+          },
+          {
+            "number": 15,
+            "score": 38.94,
+            "z": -1.11,
+            "observed": 123,
+            "expected": 134.8
+          },
+          {
+            "number": 3,
+            "score": 35.17,
+            "z": -1.48,
+            "observed": 119,
+            "expected": 134.8
+          }
+        ],
+        "strongScores": [
+          {
+            "number": 5,
+            "score": 62.18,
+            "z": 1.22,
+            "observed": 131,
+            "expected": 118.7
+          },
+          {
+            "number": 3,
+            "score": 55.24,
+            "z": 0.52,
+            "observed": 124,
+            "expected": 118.7
+          },
+          {
+            "number": 6,
+            "score": 53.26,
+            "z": 0.33,
+            "observed": 122,
+            "expected": 118.7
+          },
+          {
+            "number": 2,
+            "score": 48.3,
+            "z": -0.17,
+            "observed": 117,
+            "expected": 118.7
+          },
+          {
+            "number": 1,
+            "score": 47.31,
+            "z": -0.27,
+            "observed": 116,
+            "expected": 118.7
+          },
+          {
+            "number": 7,
+            "score": 44.34,
+            "z": -0.57,
+            "observed": 113,
+            "expected": 118.7
+          },
+          {
+            "number": 4,
+            "score": 39.38,
+            "z": -1.06,
+            "observed": 108,
+            "expected": 118.7
+          }
+        ]
+      },
+      "checksum": "a76677ea74f0ea2b9908bd890270deba0bfe6da30480bfd6ef9e2e8ee9cafd93"
     }
   ],
   "performance": {
     "summary": {
       "mode": "paper",
-      "evaluatedDraws": 22,
+      "evaluatedDraws": 23,
       "pendingDraws": 1,
       "excludedDraws": 0,
       "missingPrizeDraws": 0,
       "strategy": {
-        "lines": 44,
-        "cost": 132,
+        "lines": 46,
+        "cost": 138,
         "payout": 57,
-        "netBeforeTax": -75,
-        "maxDrawdown": 75,
+        "netBeforeTax": -81,
+        "maxDrawdown": 81,
         "winningLines": 3,
         "hitsHistogram": [
-          10,
-          21,
+          11,
+          22,
           10,
           3,
           0,
@@ -13967,15 +14573,15 @@
         ]
       },
       "baseline": {
-        "lines": 44,
-        "cost": 132,
+        "lines": 46,
+        "cost": 138,
         "payout": 0,
-        "netBeforeTax": -132,
-        "maxDrawdown": 132,
+        "netBeforeTax": -138,
+        "maxDrawdown": 138,
         "winningLines": 0,
         "hitsHistogram": [
           13,
-          19,
+          21,
           12,
           0,
           0,
@@ -16016,9 +16622,100 @@
           ],
           "strongNumber": 7
         }
+      },
+      {
+        "drawId": 3991,
+        "date": "2026-12-05",
+        "createdAt": "2026-12-02T08:00:02.479Z",
+        "algorithmVersion": "paper-disjoint-v2",
+        "status": "evaluated",
+        "strategy": [
+          {
+            "numbers": [
+              1,
+              24,
+              25,
+              27,
+              34,
+              35
+            ],
+            "strong": 5,
+            "type": "smart",
+            "label": "בחירה סטטיסטית",
+            "hits": [],
+            "strongHit": false,
+            "prize": 0
+          },
+          {
+            "numbers": [
+              7,
+              16,
+              22,
+              23,
+              33,
+              37
+            ],
+            "strong": 2,
+            "type": "disjoint-random",
+            "label": "אקראי ללא חפיפה",
+            "hits": [
+              16
+            ],
+            "strongHit": false,
+            "prize": 0
+          }
+        ],
+        "baseline": [
+          {
+            "numbers": [
+              3,
+              12,
+              13,
+              15,
+              23,
+              36
+            ],
+            "strong": 4,
+            "hits": [
+              15
+            ],
+            "strongHit": false,
+            "prize": 0
+          },
+          {
+            "numbers": [
+              8,
+              9,
+              14,
+              18,
+              24,
+              30
+            ],
+            "strong": 3,
+            "hits": [
+              18
+            ],
+            "strongHit": false,
+            "prize": 0
+          }
+        ],
+        "costPerPolicy": 6,
+        "actual": {
+          "_id": 3991,
+          "date": "2026-12-05",
+          "winNumbers": [
+            5,
+            6,
+            15,
+            16,
+            18,
+            29
+          ],
+          "strongNumber": 6
+        }
       }
     ],
     "notice": "בדיקה על הנייר בלבד. הזכיות מחושבות לפי הפרס שפורסם לטור, לפני מס; סכום חסר אינו נחשב לאפס. זו אינה הוכחה ליתרון חיזוי."
   },
-  "checksum": "316f1295ab1d3e23366957e65f097245e35978e138172ad419f9e0efd009b193"
+  "checksum": "8b900b6af062a76d6383c7d2437dc1002ec5cd7381afb55b79f5e405ce8ef206"
 }
