@@ -1,16 +1,29 @@
 {
   "schemaVersion": 1,
   "source": "https://www.pais.co.il/Lotto/lotto_resultsDownload.aspx",
-  "fetchedAt": "2026-12-27T08:00:03.049Z",
+  "fetchedAt": "2026-12-30T08:00:15.212Z",
   "eraStart": "2019-08-04",
-  "drawsHash": "066a95687ce485e8797439894fde202c3b94302123c627697a533d88d131db09",
+  "drawsHash": "8af894e372d4c8a299b0c4fe9cb4fde6a7c34ad1ed1b0a9a35ad8428e1418d03",
   "nextDraw": {
-    "id": 3999,
-    "date": "2026-12-29",
-    "cutoffAt": "2026-12-29T22:45:00+02:00",
+    "id": 4000,
+    "date": "2027-01-02",
+    "cutoffAt": "2027-01-02T22:45:00+02:00",
     "source": "https://www.pais.co.il/lotto/"
   },
   "draws": [
+    {
+      "_id": 3999,
+      "date": "2026-12-29",
+      "winNumbers": [
+        5,
+        13,
+        19,
+        24,
+        31,
+        34
+      ],
+      "strongNumber": 5
+    },
     {
       "_id": 3998,
       "date": "2026-12-26",
